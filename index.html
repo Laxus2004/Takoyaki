@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- figma:head-start -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TAKOYAKI | Osaka-Style Takoyaki</title>
+    <!-- figma:head-end -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Rubik:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- figma:body-start -->
+
+    <!-- NAVIGATION -->
+    <header class="nav" id="top">
+      <a href="#top" class="logo"><img src="images/title-logo.png" alt="TAKOYAKI" /></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#plan">Business Plan</a>
+        <a href="#order" class="nav-cta">Order Now <b class="cart-count">0</b></a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="stars"></div>
+      <div class="hero-text reveal">
+        <p class="eyebrow">A Technopreneurship Startup</p>
+        <h1 class="title">TAKOYAKI</h1>
+        <h2 class="subtitle">Osaka-Style<br />Takoyaki</h2>
+        <p class="lead">
+          Golden crispy on the outside, creamy on the inside, with tender octopus in every bite.
+          Freshly cooked street food from Osaka, made right here for you.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">See the Menu</a>
+          <a href="#plan" class="btn btn-ghost">Our Business Plan</a>
+        </div>
+        <div class="badge-row">
+          <div><strong>12</strong><span>flavors&nbsp;&nbsp;</span></div>
+          <div><strong>₱55</strong><span>starts at</span></div>
+          <div><strong>5 min</strong><span>fresh off the grill</span></div>
+        </div>
+      </div>
+      <figure class="poster reveal">
+        <img src="images/hero-takoyaki.jpg" alt="Fresh takoyaki cooking on a cast-iron pan at a night street stall" />
+        <figcaption>Unbeatable Taste!</figcaption>
+      </figure>
+    </section>
+
+    <!-- ABOUT / FEATURES -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <p class="eyebrow">Why TAKOYAKI?</p>
+        <h2>Three things in every bite</h2>
+        <p>
+          We started TAKOYAKI to bring the taste of Osaka street stalls to our local community:
+          affordable, filling, and cooked fresh in front of you.
+        </p>
+      </div>
+      <div class="features">
+        <article class="feature reveal">
+          <div class="feature-img f1"></div>
+          <h3>Golden Crispy</h3>
+          <p>Cooked in a cast-iron takoyaki pan and turned by hand until perfectly crisp outside.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-img f2"></div>
+          <h3>Sauce Drenched</h3>
+          <p>Topped with our sweet-savory takoyaki sauce, Japanese mayo, bonito flakes and nori.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-img f3"></div>
+          <h3>Tender Octo</h3>
+          <p>Generous pieces of tender octopus inside each ball, never rubbery or chewy.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section menu-section" id="menu">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Menu</p>
+        <h2>Pick your flavor</h2>
+        <p>Choose a flavor, pick 4, 8 or 12 pieces, add extra toppings, then add it to your order.</p>
+      </div>
+      <div class="filters" role="tablist">
+        <button class="filter active" data-filter="all">All Flavors</button>
+        <button class="filter" data-filter="cheese">Cheese Series</button>
+        <button class="filter" data-filter="veggie">Veggie Series</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <!-- BUSINESS PLAN -->
+    <section class="section" id="plan">
+      <div class="section-head reveal">
+        <p class="eyebrow">Technopreneurship</p>
+        <h2>The business behind the box</h2>
+      </div>
+      <div class="plan-grid">
+        <article class="plan-card reveal">
+          <span class="num">01</span>
+          <h3>Mission</h3>
+          <p>To serve authentic, affordable Osaka-style takoyaki made with fresh ingredients and friendly service.</p>
+        </article>
+        <article class="plan-card reveal">
+          <span class="num">02</span>
+          <h3>Vision</h3>
+          <p>To become the community's favorite Japanese street food stall and grow into multiple branches.</p>
+        </article>
+        <article class="plan-card reveal">
+          <span class="num">03</span>
+          <h3>Target Market</h3>
+          <p>Students, young professionals, and families looking for a quick, tasty, budget-friendly snack.</p>
+        </article>
+        <article class="plan-card reveal">
+          <span class="num">04</span>
+          <h3>Technology</h3>
+          <p>Online ordering through this website, social media marketing, and easy cash on delivery payment.</p>
+        </article>
+      </div>
+
+      <div class="swot reveal">
+        <div class="swot-item s"><h4>Strengths</h4><p>Fresh-cooked, unique taste, low price point, fast service.</p></div>
+        <div class="swot-item w"><h4>Weaknesses</h4><p>Small starting capital and a single stall location.</p></div>
+        <div class="swot-item o"><h4>Opportunities</h4><p>Growing love for Japanese food, food delivery apps, events.</p></div>
+        <div class="swot-item t"><h4>Threats</h4><p>Other street food vendors and rising ingredient costs.</p></div>
+      </div>
+    </section>
+
+    <!-- ORDER -->
+    <section class="section order-section" id="order">
+      <div class="order-wrap reveal">
+        <div class="cart">
+          <h2>Your Order</h2>
+          <ul class="cart-list" id="cartList"></ul>
+          <p class="cart-empty" id="cartEmpty">Your box is empty. Add something from the menu.</p>
+          <div class="cart-total"><span>Total</span><strong id="cartTotal">₱0</strong></div>
+        </div>
+        <form class="order-form" id="orderForm" novalidate>
+          <h2>Checkout</h2>
+          <label>Name<input name="name" type="text" placeholder="Juan Dela Cruz" required /></label>
+          <label>Contact number<input name="phone" type="tel" placeholder="09XX XXX XXXX" required /></label>
+          <label
+            >Option
+            <select name="mode">
+              <option>Delivery</option>
+            </select>
+          </label>
+          <div class="address-fields" id="addressFields">
+            <label
+              >Delivery address
+              <textarea name="address" rows="2" placeholder="House no., street, barangay, city"></textarea>
+            </label>
+            <label
+              >Landmark <span class="optional">(optional)</span>
+              <input name="landmark" type="text" placeholder="e.g. near the sari-sari store, blue gate" />
+            </label>
+          </div>
+          <label
+            >Payment
+            <select name="payment">
+              <option>Cash</option>
+            </select>
+          </label>
+          <p class="form-msg" id="formMsg" role="status"></p>
+          <button type="submit" class="btn btn-primary full">Place Order</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <a href="#top" class="logo footer-logo"><img src="images/title-logo.png" alt="TAKOYAKI" /></a>
+      <p>Osaka-Style Takoyaki &middot; Your New Local Favorite</p>
+      <p class="small">A Technopreneurship project &copy; <span id="year"></span></p>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="js/script.js"></script>
+    <!-- figma:body-end -->
+  </body>
+</html>
