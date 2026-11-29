@@ -203,7 +203,7 @@ $('#cartList').addEventListener('click', (e) => {
 
 // ---------- ORDER FORM ----------
 const orderForm = $('#orderForm');
-const ORDER_API_URL = window.TAKOYAKI_API_URL || 'backend/api/orders.php';
+const ORDER_API_URL = 'https://takoyaki-production-e321499a.up.railway.app/orders.php';
 
 orderForm.addEventListener('submit', async (e) => {
   e.preventDefault();
