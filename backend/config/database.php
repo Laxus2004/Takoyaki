@@ -1,10 +1,7 @@
 <?php
+
 declare(strict_types=1);
 
-/**
- * Local defaults work with a typical XAMPP/WAMP setup.
- * On a live server, set DB_HOST, DB_PORT, DB_NAME, DB_USER, and DB_PASSWORD.
- */
 function database(): PDO
 {
     static $pdo = null;
@@ -13,13 +10,32 @@ function database(): PDO
         return $pdo;
     }
 
-    $host = getenv('DB_HOST') ?: '127.0.0.1';
-    $port = getenv('DB_PORT') ?: '3306';
-    $name = getenv('DB_NAME') ?: 'takoyaki_db';
-    $user = getenv('DB_USER') ?: 'root';
-    $password = getenv('DB_PASSWORD') ?: '';
+    $databaseUrl = getenv('DATABASE_URL');
+
+    if ($databaseUrl) {
+        // Railway MySQL connection
+        $url = parse_url($databaseUrl);
+
+        if ($url === false || !isset($url['host'], $url['path'])) {
+            throw new RuntimeException('Invalid database URL.');
+        }
+
+        $host = $url['host'];
+        $port = $url['port'] ?? 3306;
+        $name = ltrim($url['path'], '/');
+        $user = rawurldecode($url['user'] ?? '');
+        $password = rawurldecode($url['pass'] ?? '');
+    } else {
+        // Local XAMPP connection
+        $host = getenv('DB_HOST') ?: '127.0.0.1';
+        $port = getenv('DB_PORT') ?: '3306';
+        $name = getenv('DB_NAME') ?: 'takoyaki_db';
+        $user = getenv('DB_USER') ?: 'root';
+        $password = getenv('DB_PASSWORD') ?: '';
+    }
 
     $dsn = "mysql:host={$host};port={$port};dbname={$name};charset=utf8mb4";
+
     $pdo = new PDO($dsn, $user, $password, [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
